@@ -1,0 +1,20 @@
+# ── Redundant archive (source files are tracked individually) ──
+files.zip
+
+# ── Node / web build ──
+node_modules/
+dist/
+build/
+
+# ── Flutter / Dart ──
+.dart_tool/
+.packages
+*.iml
+
+# ── IDE ──
+.idea/
+.vscode/
+
+# ── OS ──
+.DS_Store
+Thumbs.db
